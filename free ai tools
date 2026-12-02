@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free AI Tools Hub - 8 Best Free Tools</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#0f0f1a;color:white;padding:15px}
+h1{text-align:center;margin:20px 0 5px;font-size:28px}
+p.sub{text-align:center;color:#aaa;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#1e1e32;border-radius:15px;padding:15px;text-align:center;border:1px solid #333}
+.card span{font-size:35px}
+.card h3{margin:10px 0 5px;font-size:16px}
+.card p{font-size:12px;color:#bbb;min-height:36px}
+.card a{display:block;background:#ff0055;color:white;text-decoration:none;padding:10px;border-radius:10px;margin-top:10px;font-weight:bold}
+.card:nth-child(2) a{background:#00aaff}
+.card:nth-child(3) a{background:#00c853}
+.card:nth-child(4) a{background:#ff9800}
+.card:nth-child(5) a{background:#9c27b0}
+.card:nth-child(6) a{background:#009688}
+.card:nth-child(7) a{background:#e91e63}
+.card:nth-child(8) a{background:#3f51b5}
+.footer{text-align:center;margin:25px;color:#777;font-size:12px}
+@media(max-width:500px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<h1>🔥 8 Free AI Tools</h1>
+<p class="sub">Mehnge Tools ka Free Alternative - Sab Free Hai!</p>
+<div class="grid">
+
+<div class="card"><span>🌍</span><h3>1. World Labs</h3><p>Photo se poora 3D World banao, Reels ke liye</p><a href="https://worldlabs.ai" target="_blank">OPEN TOOL →</a></div>
+
+<div class="card"><span>🖼️</span><h3>2. Image2Layer</h3><p>AI Photo ko PSD Layers me todo, Edit karo</p><a href="https://www.google.com/search?q=Image2Layer+AI" target="_blank">OPEN TOOL →</a></div>
+
+<div class="card"><span>🎬</span><h3>3. Animot</h3><p>Photo + Video = Tum us Video me! Higgsfield Free</p><a href="https://animot.app" target="_blank">OPEN TOOL →</a></div>
+
+<div class="card"><span>🎵</span><h3>4. Music2Storyboard</h3><p>Gaane se poora Music Video Storyboard banao</p><a href="https://www.google.com/search?q=Music2StoryboardGen" target="_blank">OPEN TOOL →</a></div>
+
+<div class="card"><span>🧊</span><h3>5. Modelify 3D</h3><p>Photo se 3D Model banao, Print karo</p><a href="https://www.google.com/search?q=Modelify+3D+AI" target="_blank">OPEN TOOL →</a></div>
+
+<div class="card"><span>🏙️</span><h3>6. UluP Desktop</h3><p>Computer ki Files ka City Map dekho</p><a href="https://www.google.com/search?q=UluP+Desktop+AI" target="_blank">OPEN TOOL →</a></div>
+
+<div class="card"><span>😀</span><h3>7. PeelPals</h3><p>1 Selfie se 30 WhatsApp Stickers banao</p><a href="https://www.google.com/search?q=PeelPals+AI+stickers" target="_blank">OPEN TOOL →</a></div>
+
+<div class="card"><span>🏠</span><h3>8. Floor Plan AI</h3><p>Room Photo se Floor Plan + Interior Design</p><a href="https://floorplanai.net" target="_blank">OPEN TOOL →</a></div>
+
+</div>
+<p class="footer">Made by Abhinav Patil ❤️ | 8 Free AI Tools Hub</p>
+</body>
+</html>
